@@ -1,0 +1,32 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>lab.pennylane</groupId>
+  <artifactId>sonar-pennylane</artifactId>
+  <version>1.0.0-rc3</version>
+  <licenses><license><name>EUPL-1.2</name></license></licenses>
+  <developers><developer><id>anadiazmunoz</id><name>Ana Díaz-Muñoz</name><roles><role>Author of original project contributions</role><role>Maintainer</role></roles></developer></developers>
+  <packaging>sonar-plugin</packaging>
+  <name>PennyLane static subset</name>
+  <description>Experimental straight-line measurements for PennyLane 0.43.1 Python programs</description>
+  <properties><project.build.sourceEncoding>UTF-8</project.build.sourceEncoding></properties>
+  <dependencies>
+    <dependency><groupId>org.sonarsource.sonarqube</groupId><artifactId>sonar-plugin-api</artifactId><version>8.9.0.43852</version><scope>provided</scope></dependency>
+    <dependency><groupId>org.antlr</groupId><artifactId>antlr4-runtime</artifactId><version>4.13.2</version></dependency>
+    <dependency><groupId>org.junit.jupiter</groupId><artifactId>junit-jupiter-engine</artifactId><version>5.9.2</version><scope>test</scope></dependency>
+  </dependencies>
+  <build><plugins>
+    <plugin><artifactId>maven-install-plugin</artifactId><version>3.2.0</version></plugin>
+    <plugin><artifactId>maven-deploy-plugin</artifactId><version>3.2.0</version></plugin>
+    <plugin><artifactId>maven-clean-plugin</artifactId><version>3.5.0</version></plugin>
+    <plugin><artifactId>maven-resources-plugin</artifactId><version>3.5.0</version></plugin>
+    <plugin><groupId>org.antlr</groupId><artifactId>antlr4-maven-plugin</artifactId><version>4.13.2</version>
+      <executions><execution><goals><goal>antlr4</goal></goals></execution></executions>
+      <configuration><visitor>false</visitor><listener>false</listener></configuration>
+    </plugin>
+    <plugin><groupId>org.sonarsource.sonar-packaging-maven-plugin</groupId><artifactId>sonar-packaging-maven-plugin</artifactId><version>1.21.0.505</version><extensions>true</extensions>
+      <configuration><pluginKey>pennylanesubset</pluginKey><pluginClass>lab.pennylane.PennyLanePlugin</pluginClass></configuration>
+    </plugin>
+    <plugin><artifactId>maven-compiler-plugin</artifactId><version>3.10.1</version><configuration><release>17</release></configuration></plugin>
+    <plugin><artifactId>maven-surefire-plugin</artifactId><version>3.5.2</version></plugin>
+  </plugins></build>
+</project>

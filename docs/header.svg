@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="228" viewBox="0 0 1000 228" role="img" aria-labelledby="name">
+<title id="name">SonarPennyLane · Static analysis for PennyLane</title>
+<rect width="1000" height="228" rx="18" fill="#231D43"/>
+<g fill="none" stroke="#C2ADFF" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M55 114 Q85 28 115 114 T175 114 T235 114" transform="translate(-14) scale(.96 1)"/></g>
+<g fill="#FF97B9"><circle cx="64" cy="48" r="5"/><circle cx="200" cy="178" r="5"/></g>
+<g font-family="Helvetica,Arial,sans-serif"><text x="255" y="61" fill="#C2ADFF" font-size="16" letter-spacing="3">QUANTUM SOFTWARE QUALITY</text>
+<text x="251" y="135" fill="white" font-size="65" font-weight="700">SonarPennyLane</text>
+<text x="255" y="178" fill="#E4EBF3" font-size="23">Static analysis for PennyLane · Python</text></g>
+<g stroke="#C2ADFF" stroke-width="2.5" fill="none">
+<path d="M810 68H1000 M810 114H1000 M810 160H1000 M880 68V114 M949 114V160"/>
+<circle cx="880" cy="114" r="13"/><circle cx="949" cy="160" r="13"/></g>
+<g fill="#FF97B9"><circle cx="880" cy="68" r="7"/><circle cx="949" cy="114" r="7"/></g>
+</svg>

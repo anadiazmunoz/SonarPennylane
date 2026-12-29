@@ -1,0 +1,25 @@
+SonarPennyLane 1.0.0-rc3
+Original project contributions and maintenance: Ana Díaz-Muñoz.
+Primary license for original contributions: EUPL-1.2.
+
+Inherited source and modifications
+The Python front end and selected measurement algorithms are adapted from
+SonarQiskit V2 e9a5f8b5f7a35d01002ccf0f51485d92cc485082. The inherited
+copyright notices for Ana Díaz-Muñoz and AQCLab Software Quality are
+preserved in LICENSE. They concern the upstream work.
+The sensor, window analysis and trace design also derive from SonarBraket.
+
+Modified 2026-12-28. The standalone source tree uses lab.pennylane.internal,
+SDK-specific bindings, import filtering and its own build and tests.
+ORIGINAL.sha256 and UPSTREAM.sha256 identify the original snapshot and
+the local sources respectively.
+
+Third-party material
+Python 3 grammars from antlr/grammars-v4, revision
+390540080ace0921b04cb51532f9c1e9aec7ebb9, python/python3.
+Copyright (c) 2014 by Bart Kiers. MIT terms are retained in the grammar
+headers and META-INF/GRAMMAR-LICENSE.txt. The generated Java parser and
+lexer derive from those grammars. The parser grammar was modified on
+2026-12-28 to use ANTLR directly with four constant guards.
+ANTLR runtime 4.13.2 is included under BSD-3-Clause. See
+META-INF/ANTLR-LICENSE.txt for the copyright, terms and disclaimer.

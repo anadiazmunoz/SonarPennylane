@@ -1,0 +1,10 @@
+/target/
+.scannerwork/
+.env
+*.log
+*.jar
+*.tsv
+*.sqlite3
+__pycache__/
+.idea/
+.DS_Store
