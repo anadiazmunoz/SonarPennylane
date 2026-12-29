@@ -1,6 +1,6 @@
 # SonarPennyLane
 
-![SonarPennyLane — static analysis for PennyLane](docs/header.svg)
+<img width="2172" height="724" alt="sonarPennyLane logo with sonar waves" src="https://github.com/user-attachments/assets/bd22fc63-478e-4de7-aa4a-d5c68f5b9566" />
 
 A SonarQube Server plugin for static analysis of Python circuits written with PennyLane. It reports file-level counts, structural indices and selected rule violations. The plugin never executes Python code or contacts a quantum backend.
 
