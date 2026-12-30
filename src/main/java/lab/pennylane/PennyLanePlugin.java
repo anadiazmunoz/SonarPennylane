@@ -21,11 +21,11 @@ public final class PennyLanePlugin implements Plugin {
     static {
         Stream.of(Subset.KEYS,Trace.EXTRA).flatMap(List::stream).forEach(name->
             KEYS.put(name,new Metric.Builder("spl_"+name.toLowerCase(Locale.ROOT),"PennyLane "+name,
-                Metric.ValueType.INT).setDomain("PennyLane QNode subset").setQualitative(false).create()));
+                Metric.ValueType.INT).setDomain("SonarPennyLane").setQualitative(false).create()));
     }
     public static final class Rules implements RulesDefinition {
         public void define(Context context) {
-            var repo=context.createRepository("pennylanesubset","py").setName("PennyLane subset");
+            var repo=context.createRepository("pennylanesubset","py").setName("SonarPennyLane");
             repo.createRule("QCR09").setName("Repeated unitary window")
                 .setHtmlDescription("<p>Three operations have a disjoint normalized witness.</p>");
             repo.createRule("QCR08").setName("Deprecated device shots")
@@ -44,7 +44,7 @@ public final class PennyLanePlugin implements Plugin {
     }
     public static final class SensorImpl implements Sensor {
         public void describe(SensorDescriptor descriptor) {
-            descriptor.name("PennyLane unitary subset").onlyOnLanguage("py");
+            descriptor.name("SonarPennyLane").onlyOnLanguage("py");
         }
         public void execute(SensorContext context) {
             var fs=context.fileSystem();

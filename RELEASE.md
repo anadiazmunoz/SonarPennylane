@@ -1,13 +1,11 @@
-# SonarPennyLane 1.0.0-rc3
+# SonarPennyLane 1.0.0
 
-**Release candidate** for static analysis of PennyLane Python source in SonarQube Server.
+Standalone static analysis of PennyLane Python source. This release registers 31 file metrics and 2 Python rules in SonarQube. Per-file measurements, source locations for selected violations and a scanner-side evidence file. The SDK profile applies to the whole analysis.
 
-- Registers 31 file measurements. QCR08 flags a deprecated device-level shots configuration. QCR09 reports disjoint duplicate windows.
-- Provides scope and diagnostic evidence in a TSV sidecar, including partial results.
-- Includes its own grammar, parser and measurement algorithms under `lab.pennylane`. No other quantum plugin is required.
-- Selects files by explicit imports and skips recognized mixed-SDK files.
-- Defaults to SDK 0.43.1. Use `sonar.pennylane.sdk=0.45.1` for the alternative profile.
+The first stable release retains the existing plugin key, SDK defaults, rule IDs and measurement semantics. Replace the previous JAR before restarting the server.
 
-See [installation and rollback](INSTALL.md), [tested versions and limitations](README.md#tested-configuration), [catalog](CATALOG.md) and [attribution](NOTICE). A registered metric can be absent on a particular file. This release reports measurements only. Scoring and cross-technology comparisons require separate evidence and evaluation.
+Tested on SonarQube Community Build 26.11.0.134175 with Python analysis. Use explicit SDK imports in separate files. Unsupported inputs can yield partial or absent measurements. Scoring requires a separate evaluator.
 
-Attached assets: `sonar-pennylane-1.0.0-rc3.jar` and `sonar-pennylane-1.0.0-rc3.jar.sha256`. The corresponding source is available at tag `v1.0.0-rc3`.
+Download `sonar-pennylane-1.0.0.jar` and `sonar-pennylane-1.0.0.jar.sha256` together. Run `shasum -a 256 -c sonar-pennylane-1.0.0.jar.sha256` before installation. Verify the installed key `pennylanesubset` and version `1.0.0`.
+
+[Installation and rollback](https://github.com/anadiazmunoz/SonarPennylane/blob/v1.0.0/INSTALL.md) · [Metric and rule catalog](https://github.com/anadiazmunoz/SonarPennylane/blob/v1.0.0/CATALOG.md) · [License](https://github.com/anadiazmunoz/SonarPennylane/blob/v1.0.0/LICENSE) · [Notices](https://github.com/anadiazmunoz/SonarPennylane/blob/v1.0.0/NOTICE)
